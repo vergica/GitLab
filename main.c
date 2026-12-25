@@ -2,6 +2,6 @@
 
 int main()
 {
-    // @TODO: print a sentence you want.
-    printf("Hello, world!\n");
+    printf("Hello, Fudan ICS 2026! -- vergica\n");
+    return 0;
 }
