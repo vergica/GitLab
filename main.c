@@ -2,6 +2,6 @@
 
 int main()
 {
-    printf("Hello, Fudan ICS 2026! -- vergica\n");
+    printf("Hello from feature branch! Fudan ICS 2026 Lab0.\n");
     return 0;
 }
